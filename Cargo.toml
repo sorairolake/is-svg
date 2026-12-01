@@ -19,7 +19,7 @@ include = ["/LICENSES", "/README.md", "/src"]
 usvg = { version = "0.50.0", default-features = false, features = ["svgz"] }
 
 [dev-dependencies]
-anyhow = "1.0.102"
+anyhow = "1.0.105"
 clap = { version = "4.6.1", features = ["derive"] }
 
 [lints.clippy]
