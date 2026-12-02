@@ -20,7 +20,7 @@ usvg = { version = "0.50.0", default-features = false, features = ["svgz"] }
 
 [dev-dependencies]
 anyhow = "1.0.105"
-clap = { version = "4.6.9", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 
 [lints.clippy]
 cargo = { level = "warn", priority = -1 }
