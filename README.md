@@ -59,7 +59,7 @@ This project is compliant with version 3.3 of the [_REUSE Specification_]. See
 copyright notices of individual files for more details on copyright and
 licensing information.
 
-[ci-badge]: https://img.shields.io/github/actions/workflow/status/sorairolake/is-svg/CI.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
+[ci-badge]: https://img.shields.io/github/actions/workflow/status/sorairolake/is-svg/ci.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
 [ci-url]: https://github.com/sorairolake/is-svg/actions?query=branch%3Adevelop+workflow%3ACI++
 [version-badge]: https://img.shields.io/crates/v/is-svg?style=for-the-badge&logo=rust
 [version-url]: https://crates.io/crates/is-svg
