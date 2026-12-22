@@ -6,7 +6,7 @@
 name = "is-svg"
 version = "0.2.2"
 edition = "2024"
-rust-version = "1.87.0"
+rust-version = "1.89.0"
 description = "Test whether a given data is a SVG image"
 documentation = "https://docs.rs/is-svg"
 repository = "https://github.com/sorairolake/is-svg"
