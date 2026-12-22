@@ -6,7 +6,7 @@
 name = "is-svg"
 version = "0.2.2"
 edition = "2024"
-rust-version = "1.87.0"
+rust-version = "1.89.0"
 description = "Test whether a given data is a SVG image"
 documentation = "https://docs.rs/is-svg"
 repository = "https://github.com/sorairolake/is-svg"
@@ -16,7 +16,7 @@ categories = ["multimedia::images"]
 include = ["/LICENSES", "/README.md", "/src"]
 
 [dependencies]
-usvg = { version = "0.50.0", default-features = false, features = ["svgz"] }
+usvg = { version = "0.51.0", default-features = false, features = ["svgz"] }
 
 [dev-dependencies]
 anyhow = "1.0.105"
