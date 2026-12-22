@@ -36,7 +36,7 @@
 // Lint levels of rustc.
 #![deny(missing_docs)]
 
-use usvg::{Options, Tree};
+use usvg::{Options, Resolvers, Tree};
 
 /// Magic number of gzip defined in [RFC 1952].
 ///
@@ -70,7 +70,8 @@ const GZIP_MAGIC_NUMBER: [u8; 2] = [0x1F, 0x8B];
 pub fn is_svg(data: impl AsRef<[u8]>) -> bool {
     fn inner(data: &[u8]) -> bool {
         let opt = Options::default();
-        Tree::from_data(data, &opt).is_ok()
+        let resolvers = Resolvers::default();
+        Tree::from_data(data, &opt, &resolvers).is_ok()
     }
     inner(data.as_ref())
 }
